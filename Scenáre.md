@@ -1,3 +1,21 @@
-# Registrácia
+#Správa profilu
 
--  [ ] sd
+## Registrácia
+
+### Verzia 1.x
+- [ ] Ak vyplní používateľ správne dáta, príde mu overovací email a stránka mu oznámi, že mu prišiel
+- [ ] Verifikačný email obsahuje link, ktorý po kliknutí aktivuje účet a presmeruje užívateľa na rozumnú stránku
+- [ ] Ak nevyplnil povinné polia upozorníme ho
+- [ ] Ak zadal rôzne heslá upozorníme ho a heslá zmažeme
+- [ ] Ak zaškrtne, že nie je študentom školy, nemusí vyplniť školu a ročník
+- [ ] Ak zaškrtne, že jeho škola nie je v zozname, bude môcť vyplniť údaje o škole a po registrácie príde vedúcim na mail notifikácia
+- [ ] Ak je telefónne číslo v nesprávnom formáte upozorníme ho
+- [ ] Ak je email v nesprávnom formáte upozorníme ho
+
+***
+
+## Zmena údajov
+
+### Verzia 1.x
+- [ ] Užívateľ si vie zmeniť heslo
+- [ ] Užívateľ vie opraviť údaje
