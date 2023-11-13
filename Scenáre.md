@@ -18,4 +18,8 @@
 
 ### Verzia 1.x
 - [ ] Užívateľ si vie zmeniť heslo
+- [ ] Užívateľ si vie zresetovať heslo
 - [ ] Užívateľ vie opraviť údaje
+
+### Verzia 3.x
+- [ ] Užívateľ vie zmeniť svoj email, pri zmene ho musí opäť verifikovať
