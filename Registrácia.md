@@ -1,0 +1,1 @@
+Používateľ sa vie zaregistrovať, príde mu overovací email a po potvrdení mu zaktívnime účet. Registrácia ťa nepustí, ak nemáš nejaké pole vyplnené, máš zlé heslo, alebo pairing tvojej školy a ročníka nedáva zmysel
