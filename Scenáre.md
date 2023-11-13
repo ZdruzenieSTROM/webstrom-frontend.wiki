@@ -1,4 +1,4 @@
-#Správa profilu
+# Správa profilu
 
 ## Registrácia
 
