@@ -12,8 +12,6 @@
 - [ ] Ak je telefónne číslo v nesprávnom formáte upozorníme ho
 - [ ] Ak je email v nesprávnom formáte upozorníme ho
 
-***
-
 ## Zmena údajov
 
 ### Verzia 1.x
@@ -29,15 +27,26 @@
 ## Správa profilov vedúcimi
 
 ### Verzia 2.x
-- [ ] Vedúci vie pridať školu
-- [ ] Vedúci vie upraviť údaje školy
-- [ ] Vedúci vie zmeniť účastníkovi školu, a ročník
-- [ ] Vedúci vie zaregistrovať účastníka do semestra
+- [ ] Vedúci (správca obsahu) vie pridať školu 
+- [ ] Vedúci (správca obsahu) vie upraviť údaje školy
+- [ ] Vedúci (správca obsahu) vie zmeniť účastníkovi školu, a ročník
+- [ ] Vedúci vie zaregistrovať účastníka do semestra, ktorý vedúcuje
 
 ### Verzia 3.xx
-- [ ] Vedúci vievytvoriť profil účastníkovi, ktorý poslal papierove riešenie
+- [ ] Vedúci vie vytvoriť profil účastníkovi, ktorý poslal papierove riešenie
 
 ### Verzia 4.xx
 - [ ] Vedúci vie hromadne vytvoriť profily
 
-# 
+***
+
+# Korešpondečná časť
+
+## Riešenie úloh
+- [ ] Užívateľ si vie zobraziť aktuálne zadania a vidí termín série
+- [ ] Užívateľ si vie zobraziť staršie zadania
+
+## Komentáre k úlohám
+- [ ] Prihlásený užívateľ vie pridať komentár k úlohe. Po pridaní ho vidí sivo ako nezverejnený.
+- [ ] Vedúci daného semináru vie komentár zverejniť
+- [ ] Vedúci daného semináru vie komentár skryť a komentovať
