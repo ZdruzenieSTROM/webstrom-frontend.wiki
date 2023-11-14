@@ -20,6 +20,24 @@
 - [ ] Užívateľ si vie zmeniť heslo
 - [ ] Užívateľ si vie zresetovať heslo
 - [ ] Užívateľ vie opraviť údaje
+- [ ] Užívateľ si vie zmeniť školu na takú ktorá nie je v zozname, vyplniť poznámku a vedúci budú notifikaní, že majú školu pridať.
+- [ ] Užívateľ si vie zmeniť v profile, že už nenavštevuje školu
 
 ### Verzia 3.x
 - [ ] Užívateľ vie zmeniť svoj email, pri zmene ho musí opäť verifikovať
+
+## Správa profilov vedúcimi
+
+### Verzia 2.x
+- [ ] Vedúci vie pridať školu
+- [ ] Vedúci vie upraviť údaje školy
+- [ ] Vedúci vie zmeniť účastníkovi školu, a ročník
+- [ ] Vedúci vie zaregistrovať účastníka do semestra
+
+### Verzia 3.xx
+- [ ] Vedúci vievytvoriť profil účastníkovi, ktorý poslal papierove riešenie
+
+### Verzia 4.xx
+- [ ] Vedúci vie hromadne vytvoriť profily
+
+# 
