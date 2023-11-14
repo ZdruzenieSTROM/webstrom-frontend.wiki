@@ -38,7 +38,6 @@
 ### Verzia 4.xx
 - [ ] Vedúci vie hromadne vytvoriť profily
 
-***
 
 # Korešpondečná časť
 
