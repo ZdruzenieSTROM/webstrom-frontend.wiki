@@ -32,20 +32,108 @@
 - [ ] Vedúci (správca obsahu) vie zmeniť účastníkovi školu, a ročník
 - [ ] Vedúci vie zaregistrovať účastníka do semestra, ktorý vedúcuje
 
-### Verzia 3.xx
+### Verzia 3.x
 - [ ] Vedúci vie vytvoriť profil účastníkovi, ktorý poslal papierove riešenie
 
-### Verzia 4.xx
+### Verzia 4.x
 - [ ] Vedúci vie hromadne vytvoriť profily
 
+
+## Login
+- [ ] Užívateľ sa vie prihlásiť do svojho účtu
+- [ ] Pri prihlásení je možnosť prekliku na registráciu
 
 # Korešpondečná časť
 
 ## Riešenie úloh
+
 - [ ] Užívateľ si vie zobraziť aktuálne zadania a vidí termín série
 - [ ] Užívateľ si vie zobraziť staršie zadania
+- [ ] Neprihlásenému užívateľovi pri kliknutí na odovzdať sa zobrazí login
+- [ ] Prihlásený užívateľ pred odovzdaním prvej úlohy dostane na kontrolu svoje údaje
+- [ ] Prihlásený užívateľ vie odovzdať úlohu v pdf
+- [ ] Ak odovzdá iný formát informujeme ho, že riešenie treba skonvertovať a odporučíme ako
+- [ ] Ak odovzdá príliš veľký súbor informujeme ho
+- [ ] Účastník vie odovzdať po termíne a v takom prípade bude upozornený, že odvzdáva po termíne
+- [ ] Účastník vidí, že úlohu už odovzdal zo zadaní
+- [ ] Účastník si vie pozrieť odovzdané riešenie
+- [ ] Účastník nevie nahrať po termíne (ak uplynuli povolené omeškania)
+- [ ] Účastník nevie znova odovzdať úlohu ak to v danom stave omeškania nie je povolené
 
 ## Komentáre k úlohám
+
+### Verzia 1.x
 - [ ] Prihlásený užívateľ vie pridať komentár k úlohe. Po pridaní ho vidí sivo ako nezverejnený.
 - [ ] Vedúci daného semináru vie komentár zverejniť
-- [ ] Vedúci daného semináru vie komentár skryť a komentovať
+- [ ] Vedúci daného semináru vie komentár skryť a komentovať účastníkov komentár
+- [ ] Vedúci daného semináru vie dodatočne zverejniť skrytý komentár
+- [ ] Vedúci daného semináru vie skryť zverejnený komentár
+- [ ] Vedúci daného semináru vie komentovať
+- [ ] Neprihlásený účastník vidí komentáre a správu, že sa musí prihlásiť aby vedel komentovať
+- [ ] Prihlasený účastník vidí iba verejné komentáre
+- [ ] Vedúci daného seminára vidí všetky(aj skryté) komentáre a aj prípadné odpovede na komentáre
+- [ ] Vedúci, ktorýnevedúcuje daný seminár vidí komentáre rovnako ako účastník
+
+### Verzia 3.x
+- [ ] Ak účastník dal komentár k úlohe, bude notifikovaný ak sa v diskusii stane nejaká akcia
+
+## Opravovanie
+- [ ] Vedúci daného semináru si vie stiahnuť riešenia v zipku. Riešenia po termíne sú odlíšené
+- [ ] Vedúci daného semináru vie nahrať opravené riešenia v zipku
+- [ ] Vedúci daného semináru vie zobraziť riešenie konkrétneho riešiteľa
+- [ ] Vedúci daného semináru vie nahrať riešenie konkrétneho riešiteľa
+- [ ] Vedúci daného semináru vie nahrať opravené riešenie konkrétneho riešiteľa
+- [ ] Vedúci daného semináru vie zapísať body konkrétneho riešiteľa
+- [ ] Vedúci daného semináru vie vytvoriť odovzdanie úlohy za daného riešiteľa
+
+### Verzia 3.x
+- [ ] Vedúci daného semináru vie označiť najkrajšie riešenia
+- [ ] Vedúci daného semináru vie priradiť opravovateľov
+- [ ] Vedúci daného semináru vie nahrať vzorák
+- [ ] Vedúci daného semináru vie nahrať komentár
+- [ ] Vedúci vie spravovať hlasy
+
+## Správa série
+- [ ] Vedúci daného semináru vie exportovať riešiteľov daného semestra s kontaktnými údajmi
+- [ ] Vedúci daného semináru vie generovať poradie do časopisu za sériu
+- [ ] Vedúci daného semináru vie generovať poradie do časopisu za semester
+- [ ] Vedúci daného semináru vie generovať pozvánky
+- [ ] Vedúci daného semináru vie generovať ospravedlnenky na školy
+- [ ] Vedúci daného semináru vie generovať štítky
+- [ ] Vedúci daného semináru vizuálne vidí stav opravovania úloh v sérií
+- [ ] Vedúci daného semináru vie uzavrieť poradie série
+- [ ] Vedúci daného semináru vie nahrať časopis
+
+### Verzia 3.x
+- [ ] Vedúci daného semináru vie hromadne vytvoriť registráciu a úlohy používateľom
+
+## Po opravovaní
+- [ ] Užívateľ si vie pozrieť svoje opravené riešenie (ak odovzdal)
+- [ ] Užívateľ si vie pozrieť vzorové riešenie
+- [ ] Užívateľ si vie zobraziť poradie
+- [ ] Užívateľ si vie pozrieť časopis
+- [ ] Užívateľ vidí, či je séria uzavretá a poradie finálne
+
+### Verzia 3.x
+- [ ] Užívateľ vidí či dostal hlasy
+- [ ] Užívateľ vidí, či odovzdal po termíne
+
+## Nahratie semestra
+- [ ] Vedúci daného semináru vie vytvoriť semester, ideáalne nahratím zdrojáku k úlohám a následným doopravením.
+- [ ] Vedúci daného semináru vie upraviť súčtový vzorec, deadliny a povolené omeškania
+
+# Jednodňové súťaže
+
+## Prezeranie súťaže
+
+## Administrácia jednodňoviek
+
+# Obsah
+
+## Príspevky
+
+## Menu
+
+## Statické stránky
+
+# Vizuál
