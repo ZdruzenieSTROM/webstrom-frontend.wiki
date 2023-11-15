@@ -118,6 +118,7 @@
 - [ ] Užívateľ si vie zobraziť poradie
 - [ ] Užívateľ si vie pozrieť časopis
 - [ ] Užívateľ vidí, či je séria uzavretá a poradie finálne
+- [ ] Bonifikácia sa spočítala správne
 
 ### Verzia 3.x
 - [ ] Užívateľ vidí či dostal hlasy
@@ -173,6 +174,9 @@
 -  [ ] Existuje stránka s informáciami o združení, stiahnutím stanov a prihláškou do združenia
 -  [ ] Existuje stránka s ochranou osobných údajov  
 -  [ ] Existuje rázcestníková stránka na naše aktivity
+
+# Administrácia
+- [ ] Pri chybe príde upozornenie na email
 
 # Vizuál
 - [ ] Stránku vieme zobraziť na mobile
