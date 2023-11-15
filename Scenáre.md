@@ -43,6 +43,9 @@
 - [ ] Užívateľ sa vie prihlásiť do svojho účtu
 - [ ] Pri prihlásení je možnosť prekliku na registráciu
 
+### Verzia 3.x
+- [ ] Po prihlásení redirect na seminár, ktorý je vhodný pre vekovú kategóriu riešiteľa
+
 # Korešpondečná časť
 
 ## Riešenie úloh
@@ -51,6 +54,7 @@
 - [ ] Užívateľ si vie zobraziť staršie zadania
 - [ ] Neprihlásenému užívateľovi pri kliknutí na odovzdať sa zobrazí login
 - [ ] Prihlásený užívateľ pred odovzdaním prvej úlohy dostane na kontrolu svoje údaje
+- [ ] Prihláseného používateľa pustí odovzdať úlohu, ib ak má správny ročník na danú súťaž
 - [ ] Prihlásený užívateľ vie odovzdať úlohu v pdf
 - [ ] Ak odovzdá iný formát informujeme ho, že riešenie treba skonvertovať a odporučíme ako
 - [ ] Ak odovzdá príliš veľký súbor informujeme ho
@@ -59,6 +63,7 @@
 - [ ] Účastník si vie pozrieť odovzdané riešenie
 - [ ] Účastník nevie nahrať po termíne (ak uplynuli povolené omeškania)
 - [ ] Účastník nevie znova odovzdať úlohu ak to v danom stave omeškania nie je povolené
+- [ ] Dá sa prekliknúť sa na pravidlá
 
 ## Komentáre k úlohám
 
@@ -125,15 +130,50 @@
 # Jednodňové súťaže
 
 ## Prezeranie súťaže
+-  [ ] Ak je zverejnený nový ročník vidno kedy sa bude konať
+-  [ ] Ak je otvorená registrácia je na ňu link a je vidno do kedy sa dá registrovať
+-  [ ] Dá sa prekliknúť na pravidlá súťaže
+-  [ ] Zobrazuje sa krátky popis súťaže
+-  [ ] Dá sa prezerať archív súťaže (staré zadania, brožúry, fotky)
+
 
 ## Administrácia jednodňoviek
+-  [ ] Vedúci daného semináru vie vytvoriť nový ročník
+-  [ ] Vedúci daného semináru vie nastaviť registráciu
+-  [ ] Vedúci daného semináru vie pridať brožúrku, výsledkovku ...
+
+### Verzia 3.x
+- [ ] Výsledky sú zobrazované ako poradie série
 
 # Obsah
 
 ## Príspevky
+- [ ] Vedúci (správca obsahu) vie pridať príspevok
+- [ ] Vedúci (správca obsahu) vie upraviť príspevok
+- [ ] Vedúci (správca obsahu) je upozornený chybou ak chce pridať príliš dlhý short_text ... tento patrí do description
+- [ ] Kadžý vie zobraziť príspevky chronologicky
+- [ ] K príspevku sa dajú pripojiť linky
+
+### Verzia 3.x
+- [ ] Do banneru sa dá pridať upozornenie
 
 ## Menu
+- [ ] Vedúci (správca obsahu) vie pridať položku v menu
+- [ ] Vedúci (správca obsahu) vie upraviť a odstrániť položku v menu
 
 ## Statické stránky
+-  [ ] Vedúci (správca obsahu) vie pridať statickú stránku
+-  [ ] Vedúci (správca obsahu) vie upraviť statickú stránku
+-  [ ] Každý si vie pozrieť zverejnenú statickú stránku
+-  [ ] Vedúci si vedia pozrieť nezverejnenú statickú stránku
+
+## Obsah
+-  [ ] Existuje stránka o 2 percentách
+-  [ ] Existuje stránka s kontaktom
+-  [ ] Existuje stránka s informáciami o združení, stiahnutím stanov a prihláškou do združenia
+-  [ ] Existuje stránka s ochranou osobných údajov  
+-  [ ] Existuje rázcestníková stránka na naše aktivity
 
 # Vizuál
+- [ ] Stránku vieme zobraziť na mobile
+- [ ] Stránka má favicon a vhodný názov v tabe
