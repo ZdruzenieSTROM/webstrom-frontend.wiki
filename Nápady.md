@@ -1,0 +1,2 @@
+- mozno sa zamysliet ako dat na oci detom pravidla, ked teraz riesia cez internet - mozno dat na nich nejaky prelink nad aktivnu seriu?
+  - tento napad riesi problem s tym, ze malo dnesnych deti cita pravidla - ci uz o tom ako nahravat riesenia, alebo o tom ze sa geometria nema rysovat
