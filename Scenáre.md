@@ -58,7 +58,7 @@
 - [x] Prihlásený užívateľ vie odovzdať úlohu v pdf
 - [ ] Ak odovzdá iný formát informujeme ho, že riešenie treba skonvertovať a odporučíme ako
 - [ ] Ak odovzdá príliš veľký súbor informujeme ho
-- [ ] Účastník vie odovzdať po termíne a v takom prípade bude upozornený, že odovzdáva po termíne
+- [x] Účastník vie odovzdať po termíne a v takom prípade bude upozornený, že odovzdáva po termíne
 - [x] Účastník vidí, že úlohu už odovzdal zo zadaní
 - [x] Účastník si vie pozrieť odovzdané riešenie
 - [x] Účastník nevie nahrať po termíne (ak uplynuli povolené omeškania)
@@ -75,7 +75,7 @@
 - [x] Vedúci daného semináru vie skryť zverejnený komentár
 - [x] Vedúci daného semináru vie komentovať
 - [x] Neprihlásený účastník vidí komentáre a správu, že sa musí prihlásiť aby vedel komentovať
-- [ ] Prihlasený účastník vidí iba verejné komentáre
+- [x] Prihlasený účastník vidí iba verejné komentáre
 - [x] Vedúci daného seminára vidí všetky(aj skryté) komentáre a aj prípadné odpovede na komentáre
 - [ ] Vedúci, ktorý nevedúcuje daný seminár vidí komentáre rovnako ako účastník
 
