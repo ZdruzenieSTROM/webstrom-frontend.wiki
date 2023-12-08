@@ -3,23 +3,23 @@
 ## Registrácia
 
 ### Verzia 1.x
-- [ ] Ak vyplní používateľ správne dáta, príde mu overovací email a stránka mu oznámi, že mu prišiel
-- [ ] Verifikačný email obsahuje link, ktorý po kliknutí aktivuje účet a presmeruje užívateľa na rozumnú stránku
-- [ ] Ak nevyplnil povinné polia upozorníme ho
+- [x] Ak vyplní používateľ správne dáta, príde mu overovací email a stránka mu oznámi, že mu prišiel
+- [x] Verifikačný email obsahuje link, ktorý po kliknutí aktivuje účet a presmeruje užívateľa na rozumnú stránku
+- [x] Ak nevyplnil povinné polia upozorníme ho
 - [ ] Ak zadal rôzne heslá upozorníme ho a heslá zmažeme
-- [ ] Ak zaškrtne, že nie je študentom školy, nemusí vyplniť školu a ročník
-- [ ] Ak zaškrtne, že jeho škola nie je v zozname, bude môcť vyplniť údaje o škole a po registrácie príde vedúcim na mail notifikácia
-- [ ] Ak je telefónne číslo v nesprávnom formáte upozorníme ho
-- [ ] Ak je email v nesprávnom formáte upozorníme ho
+- [x] Ak zaškrtne, že nie je študentom školy, nemusí vyplniť školu a ročník
+- [x] Ak zaškrtne, že jeho škola nie je v zozname, bude môcť vyplniť údaje o škole a po registrácie príde vedúcim na mail notifikácia
+- [x] Ak je telefónne číslo v nesprávnom formáte upozorníme ho
+- [x] Ak je email v nesprávnom formáte upozorníme ho
 
 ## Zmena údajov
 
 ### Verzia 1.x
-- [ ] Užívateľ si vie zmeniť heslo
+- [x] Užívateľ si vie zmeniť heslo
 - [ ] Užívateľ si vie zresetovať heslo
 - [ ] Užívateľ vie opraviť údaje
-- [ ] Užívateľ si vie zmeniť školu na takú ktorá nie je v zozname, vyplniť poznámku a vedúci budú notifikaní, že majú školu pridať.
-- [ ] Užívateľ si vie zmeniť v profile, že už nenavštevuje školu
+- [x] Užívateľ si vie zmeniť školu na takú ktorá nie je v zozname, vyplniť poznámku a vedúci budú notifikaní, že majú školu pridať.
+- [x] Užívateľ si vie zmeniť v profile, že už nenavštevuje školu
 
 ### Verzia 3.x
 - [ ] Užívateľ vie zmeniť svoj email, pri zmene ho musí opäť verifikovať
@@ -40,7 +40,7 @@
 
 
 ## Login
-- [ ] Užívateľ sa vie prihlásiť do svojho účtu
+- [x] Užívateľ sa vie prihlásiť do svojho účtu
 - [ ] Pri prihlásení je možnosť prekliku na registráciu
 
 ### Verzia 3.x
@@ -50,45 +50,45 @@
 
 ## Riešenie úloh
 
-- [ ] Užívateľ si vie zobraziť aktuálne zadania a vidí termín série
-- [ ] Užívateľ si vie zobraziť staršie zadania
+- [x] Užívateľ si vie zobraziť aktuálne zadania a vidí termín série
+- [x] Užívateľ si vie zobraziť staršie zadania
 - [ ] Neprihlásenému užívateľovi pri kliknutí na odovzdať sa zobrazí login
-- [ ] Prihlásený užívateľ pred odovzdaním prvej úlohy dostane na kontrolu svoje údaje
-- [ ] Prihláseného používateľa pustí odovzdať úlohu, ib ak má správny ročník na danú súťaž
-- [ ] Prihlásený užívateľ vie odovzdať úlohu v pdf
+- [x] Prihlásený užívateľ pred odovzdaním prvej úlohy dostane na kontrolu svoje údaje
+- [ ] Prihláseného používateľa pustí odovzdať úlohu, iba ak má správny ročník na danú súťaž
+- [x] Prihlásený užívateľ vie odovzdať úlohu v pdf
 - [ ] Ak odovzdá iný formát informujeme ho, že riešenie treba skonvertovať a odporučíme ako
 - [ ] Ak odovzdá príliš veľký súbor informujeme ho
-- [ ] Účastník vie odovzdať po termíne a v takom prípade bude upozornený, že odvzdáva po termíne
-- [ ] Účastník vidí, že úlohu už odovzdal zo zadaní
-- [ ] Účastník si vie pozrieť odovzdané riešenie
-- [ ] Účastník nevie nahrať po termíne (ak uplynuli povolené omeškania)
-- [ ] Účastník nevie znova odovzdať úlohu ak to v danom stave omeškania nie je povolené
+- [ ] Účastník vie odovzdať po termíne a v takom prípade bude upozornený, že odovzdáva po termíne
+- [x] Účastník vidí, že úlohu už odovzdal zo zadaní
+- [x] Účastník si vie pozrieť odovzdané riešenie
+- [x] Účastník nevie nahrať po termíne (ak uplynuli povolené omeškania)
+- [x] Účastník nevie znova odovzdať úlohu ak to v danom stave omeškania nie je povolené
 - [ ] Dá sa prekliknúť sa na pravidlá
 
 ## Komentáre k úlohám
 
 ### Verzia 1.x
-- [ ] Prihlásený užívateľ vie pridať komentár k úlohe. Po pridaní ho vidí sivo ako nezverejnený.
-- [ ] Vedúci daného semináru vie komentár zverejniť
-- [ ] Vedúci daného semináru vie komentár skryť a komentovať účastníkov komentár
-- [ ] Vedúci daného semináru vie dodatočne zverejniť skrytý komentár
-- [ ] Vedúci daného semináru vie skryť zverejnený komentár
-- [ ] Vedúci daného semináru vie komentovať
-- [ ] Neprihlásený účastník vidí komentáre a správu, že sa musí prihlásiť aby vedel komentovať
+- [x] Prihlásený užívateľ vie pridať komentár k úlohe. Po pridaní ho vidí sivo ako nezverejnený.
+- [x] Vedúci daného semináru vie komentár zverejniť
+- [x] Vedúci daného semináru vie komentár skryť a komentovať účastníkov komentár
+- [x] Vedúci daného semináru vie dodatočne zverejniť skrytý komentár
+- [x] Vedúci daného semináru vie skryť zverejnený komentár
+- [x] Vedúci daného semináru vie komentovať
+- [x] Neprihlásený účastník vidí komentáre a správu, že sa musí prihlásiť aby vedel komentovať
 - [ ] Prihlasený účastník vidí iba verejné komentáre
-- [ ] Vedúci daného seminára vidí všetky(aj skryté) komentáre a aj prípadné odpovede na komentáre
-- [ ] Vedúci, ktorýnevedúcuje daný seminár vidí komentáre rovnako ako účastník
+- [x] Vedúci daného seminára vidí všetky(aj skryté) komentáre a aj prípadné odpovede na komentáre
+- [ ] Vedúci, ktorý nevedúcuje daný seminár vidí komentáre rovnako ako účastník
 
 ### Verzia 3.x
 - [ ] Ak účastník dal komentár k úlohe, bude notifikovaný ak sa v diskusii stane nejaká akcia
 
 ## Opravovanie
-- [ ] Vedúci daného semináru si vie stiahnuť riešenia v zipku. Riešenia po termíne sú odlíšené
-- [ ] Vedúci daného semináru vie nahrať opravené riešenia v zipku
-- [ ] Vedúci daného semináru vie zobraziť riešenie konkrétneho riešiteľa
-- [ ] Vedúci daného semináru vie nahrať riešenie konkrétneho riešiteľa
-- [ ] Vedúci daného semináru vie nahrať opravené riešenie konkrétneho riešiteľa
-- [ ] Vedúci daného semináru vie zapísať body konkrétneho riešiteľa
+- [x] Vedúci daného semináru si vie stiahnuť riešenia v zipku. Riešenia po termíne sú odlíšené
+- [x] Vedúci daného semináru vie nahrať opravené riešenia v zipku
+- [x] Vedúci daného semináru vie zobraziť riešenie konkrétneho riešiteľa
+- [x] Vedúci daného semináru vie nahrať riešenie konkrétneho riešiteľa
+- [x] Vedúci daného semináru vie nahrať opravené riešenie konkrétneho riešiteľa
+- [x] Vedúci daného semináru vie zapísať body konkrétneho riešiteľa
 - [ ] Vedúci daného semináru vie vytvoriť odovzdanie úlohy za daného riešiteľa
 
 ### Verzia 3.x
@@ -99,23 +99,23 @@
 - [ ] Vedúci vie spravovať hlasy
 
 ## Správa série
-- [ ] Vedúci daného semináru vie exportovať riešiteľov daného semestra s kontaktnými údajmi
-- [ ] Vedúci daného semináru vie generovať poradie do časopisu za sériu
-- [ ] Vedúci daného semináru vie generovať poradie do časopisu za semester
+- [x] Vedúci daného semináru vie exportovať riešiteľov daného semestra s kontaktnými údajmi
+- [x] Vedúci daného semináru vie generovať poradie do časopisu za sériu
+- [x] Vedúci daného semináru vie generovať poradie do časopisu za semester
 - [ ] Vedúci daného semináru vie generovať pozvánky
 - [ ] Vedúci daného semináru vie generovať ospravedlnenky na školy
-- [ ] Vedúci daného semináru vie generovať štítky
-- [ ] Vedúci daného semináru vizuálne vidí stav opravovania úloh v sérií
+- [x] Vedúci daného semináru vie generovať štítky
+- [x] Vedúci daného semináru vizuálne vidí stav opravovania úloh v sérií
 - [ ] Vedúci daného semináru vie uzavrieť poradie série
-- [ ] Vedúci daného semináru vie nahrať časopis
+- [x] Vedúci daného semináru vie nahrať časopis
 
 ### Verzia 3.x
 - [ ] Vedúci daného semináru vie hromadne vytvoriť registráciu a úlohy používateľom
 
 ## Po opravovaní
-- [ ] Užívateľ si vie pozrieť svoje opravené riešenie (ak odovzdal)
-- [ ] Užívateľ si vie pozrieť vzorové riešenie
-- [ ] Užívateľ si vie zobraziť poradie
+- [x] Užívateľ si vie pozrieť svoje opravené riešenie (ak odovzdal)
+- [x] Užívateľ si vie pozrieť vzorové riešenie
+- [x] Užívateľ si vie zobraziť poradie
 - [ ] Užívateľ si vie pozrieť časopis
 - [ ] Užívateľ vidí, či je séria uzavretá a poradie finálne
 - [ ] Bonifikácia sa spočítala správne
@@ -125,7 +125,7 @@
 - [ ] Užívateľ vidí, či odovzdal po termíne
 
 ## Nahratie semestra
-- [ ] Vedúci daného semináru vie vytvoriť semester, ideáalne nahratím zdrojáku k úlohám a následným doopravením.
+- [ ] Vedúci daného semináru vie vytvoriť semester, ideálne nahratím zdrojáku k úlohám a následným doopravením.
 - [ ] Vedúci daného semináru vie upraviť súčtový vzorec, deadliny a povolené omeškania
 
 # Jednodňové súťaže
@@ -133,8 +133,8 @@
 ## Prezeranie súťaže
 -  [ ] Ak je zverejnený nový ročník vidno kedy sa bude konať
 -  [ ] Ak je otvorená registrácia je na ňu link a je vidno do kedy sa dá registrovať
--  [ ] Dá sa prekliknúť na pravidlá súťaže
--  [ ] Zobrazuje sa krátky popis súťaže
+-  [x] Dá sa prekliknúť na pravidlá súťaže
+-  [x] Zobrazuje sa krátky popis súťaže
 -  [ ] Dá sa prezerať archív súťaže (staré zadania, brožúry, fotky)
 
 
@@ -149,10 +149,10 @@
 # Obsah
 
 ## Príspevky
-- [ ] Vedúci (správca obsahu) vie pridať príspevok
-- [ ] Vedúci (správca obsahu) vie upraviť príspevok
+- [x] Vedúci (správca obsahu) vie pridať príspevok
+- [x] Vedúci (správca obsahu) vie upraviť príspevok
 - [ ] Vedúci (správca obsahu) je upozornený chybou ak chce pridať príliš dlhý short_text ... tento patrí do description
-- [ ] Kadžý vie zobraziť príspevky chronologicky
+- [x] Kadžý vie zobraziť príspevky chronologicky
 - [ ] K príspevku sa dajú pripojiť linky
 
 ### Verzia 3.x
@@ -172,7 +172,7 @@
 -  [ ] Existuje stránka o 2 percentách
 -  [ ] Existuje stránka s kontaktom
 -  [ ] Existuje stránka s informáciami o združení, stiahnutím stanov a prihláškou do združenia
--  [ ] Existuje stránka s ochranou osobných údajov  
+-  [x] Existuje stránka s ochranou osobných údajov  
 -  [ ] Existuje rázcestníková stránka na naše aktivity
 
 # Administrácia
