@@ -65,6 +65,7 @@
 - [x] Účastník nevie znova odovzdať úlohu ak to v danom stave omeškania nie je povolené
 - [ ] Dá sa prekliknúť sa na pravidlá
 - [ ] Dá sa prekliknúť na tipy ako dobre riešiť (Možno nejaký handling obsahu)
+- [ ] Pri odovzdávaní zobrazíme nejaké usmernenie ako odovzať (iba pdf a nerozmazane odporučiť scan)
 
 ## Komentáre k úlohám
 
