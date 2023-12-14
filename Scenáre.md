@@ -98,6 +98,7 @@
 - [ ] Vedúci daného semináru vie nahrať vzorák
 - [ ] Vedúci daného semináru vie nahrať komentár
 - [ ] Vedúci vie spravovať hlasy
+- [ ] Vedúci vie nahodiť upozornenie riešiteľa (opozdenia, opisovania, porušenia pravidiel) a vie si to zobraziť
 
 ## Správa série
 - [x] Vedúci daného semináru vie exportovať riešiteľov daného semestra s kontaktnými údajmi
