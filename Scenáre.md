@@ -64,6 +64,7 @@
 - [x] Účastník nevie nahrať po termíne (ak uplynuli povolené omeškania)
 - [x] Účastník nevie znova odovzdať úlohu ak to v danom stave omeškania nie je povolené
 - [ ] Dá sa prekliknúť sa na pravidlá
+- [ ] Dá sa prekliknúť na tipy ako dobre riešiť (Možno nejaký handling obsahu)
 
 ## Komentáre k úlohám
 
