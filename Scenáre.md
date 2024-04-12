@@ -119,7 +119,7 @@
 - [x] Užívateľ si vie pozrieť svoje opravené riešenie (ak odovzdal)
 - [x] Užívateľ si vie pozrieť vzorové riešenie
 - [x] Užívateľ si vie zobraziť poradie
-- [ ] Užívateľ si vie pozrieť časopis
+- [x] Užívateľ si vie pozrieť časopis
 - [ ] Užívateľ vidí, či je séria uzavretá a poradie finálne
 - [ ] Bonifikácia sa spočítala správne
 
@@ -134,11 +134,11 @@
 # Jednodňové súťaže
 
 ## Prezeranie súťaže
--  [ ] Ak je zverejnený nový ročník vidno kedy sa bude konať
--  [ ] Ak je otvorená registrácia je na ňu link a je vidno do kedy sa dá registrovať
+-  [x] Ak je zverejnený nový ročník vidno kedy sa bude konať
+-  [x] Ak je otvorená registrácia je na ňu link a je vidno do kedy sa dá registrovať
 -  [x] Dá sa prekliknúť na pravidlá súťaže
 -  [x] Zobrazuje sa krátky popis súťaže
--  [ ] Dá sa prezerať archív súťaže (staré zadania, brožúry, fotky)
+-  [x] Dá sa prezerať archív súťaže (staré zadania, brožúry, fotky)
 
 
 ## Administrácia jednodňoviek
@@ -168,7 +168,7 @@
 ## Statické stránky
 -  [ ] Vedúci (správca obsahu) vie pridať statickú stránku
 -  [ ] Vedúci (správca obsahu) vie upraviť statickú stránku
--  [ ] Každý si vie pozrieť zverejnenú statickú stránku
+-  [x] Každý si vie pozrieť zverejnenú statickú stránku
 -  [ ] Vedúci si vedia pozrieť nezverejnenú statickú stránku
 
 ## Obsah
@@ -183,4 +183,4 @@
 
 # Vizuál
 - [ ] Stránku vieme zobraziť na mobile
-- [ ] Stránka má favicon a vhodný názov v tabe
+- [x] Stránka má favicon a vhodný názov v tabe
