@@ -52,7 +52,7 @@
 
 - [x] Užívateľ si vie zobraziť aktuálne zadania a vidí termín série
 - [x] Užívateľ si vie zobraziť staršie zadania
-- [ ] Neprihlásenému užívateľovi pri kliknutí na odovzdať sa zobrazí login
+- [x] Neprihlásenému užívateľovi pri kliknutí na odovzdať sa zobrazí login
 - [x] Prihlásený užívateľ pred odovzdaním prvej úlohy dostane na kontrolu svoje údaje
 - [ ] Prihláseného používateľa pustí odovzdať úlohu, iba ak má správny ročník na danú súťaž
 - [x] Prihlásený užívateľ vie odovzdať úlohu v pdf
