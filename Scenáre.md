@@ -17,7 +17,7 @@
 ### Verzia 1.x
 - [x] Užívateľ si vie zmeniť heslo
 - [ ] Užívateľ si vie zresetovať heslo
-- [ ] Užívateľ vie opraviť údaje
+- [x] Užívateľ vie opraviť údaje
 - [x] Užívateľ si vie zmeniť školu na takú ktorá nie je v zozname, vyplniť poznámku a vedúci budú notifikaní, že majú školu pridať.
 - [x] Užívateľ si vie zmeniť v profile, že už nenavštevuje školu
 
