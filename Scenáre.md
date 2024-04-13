@@ -57,7 +57,7 @@
 - [x] Prihláseného používateľa pustí odovzdať úlohu, iba ak má správny ročník na danú súťaž
 - [x] Prihlásený užívateľ vie odovzdať úlohu v pdf
 - [x] Uživateľ nevie odovzdať iný formát ako pdf
-- [ ] Ak odovzdá príliš veľký súbor informujeme ho
+- [x] Ak odovzdá príliš veľký súbor informujeme ho
 - [x] Účastník vie odovzdať po termíne a v takom prípade bude upozornený, že odovzdáva po termíne
 - [x] Účastník vidí, že úlohu už odovzdal zo zadaní
 - [x] Účastník si vie pozrieť odovzdané riešenie
