@@ -121,7 +121,7 @@
 - [x] Užívateľ si vie zobraziť poradie
 - [x] Užívateľ si vie pozrieť časopis
 - [ ] Užívateľ vidí, či je séria uzavretá a poradie finálne
-- [ ] Bonifikácia sa spočítala správne
+- [x] Bonifikácia sa spočítala správne
 
 ### Verzia 3.x
 - [ ] Užívateľ vidí či dostal hlasy
