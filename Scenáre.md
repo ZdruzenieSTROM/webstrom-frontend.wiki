@@ -54,7 +54,7 @@
 - [x] Užívateľ si vie zobraziť staršie zadania
 - [x] Neprihlásenému užívateľovi pri kliknutí na odovzdať sa zobrazí login
 - [x] Prihlásený užívateľ pred odovzdaním prvej úlohy dostane na kontrolu svoje údaje
-- [ ] Prihláseného používateľa pustí odovzdať úlohu, iba ak má správny ročník na danú súťaž
+- [x] Prihláseného používateľa pustí odovzdať úlohu, iba ak má správny ročník na danú súťaž
 - [x] Prihlásený užívateľ vie odovzdať úlohu v pdf
 - [ ] Ak odovzdá iný formát informujeme ho, že riešenie treba skonvertovať a odporučíme ako
 - [ ] Ak odovzdá príliš veľký súbor informujeme ho
