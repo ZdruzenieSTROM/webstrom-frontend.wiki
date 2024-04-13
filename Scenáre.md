@@ -79,7 +79,7 @@
 - [x] Neprihlásený účastník vidí komentáre a správu, že sa musí prihlásiť aby vedel komentovať
 - [x] Prihlasený účastník vidí iba verejné komentáre
 - [x] Vedúci daného seminára vidí všetky(aj skryté) komentáre a aj prípadné odpovede na komentáre
-- [ ] Vedúci, ktorý nevedúcuje daný seminár vidí komentáre rovnako ako účastník
+- [x] Vedúci, ktorý nevedúcuje daný seminár vidí komentáre rovnako ako účastník
 
 ### Verzia 3.x
 - [x] Ak účastník dal komentár k úlohe, bude notifikovaný ak sa v diskusii stane nejaká akcia
