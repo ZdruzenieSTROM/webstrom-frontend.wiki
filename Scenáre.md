@@ -88,7 +88,7 @@
 - [x] Vedúci daného semináru si vie stiahnuť riešenia v zipku. Riešenia po termíne sú odlíšené
 - [x] Vedúci daného semináru vie nahrať opravené riešenia v zipku
 - [x] Vedúci daného semináru vie zobraziť riešenie konkrétneho riešiteľa
-- [x] Vedúci daného semináru vie nahrať riešenie konkrétneho riešiteľa
+- [ ] Vedúci daného semináru vie nahrať riešenie konkrétneho riešiteľa
 - [x] Vedúci daného semináru vie nahrať opravené riešenie konkrétneho riešiteľa
 - [x] Vedúci daného semináru vie zapísať body konkrétneho riešiteľa
 - [ ] Vedúci daného semináru vie vytvoriť odovzdanie úlohy za daného riešiteľa
@@ -108,7 +108,7 @@
 - [ ] Vedúci daného semináru vie generovať pozvánky
 - [ ] Vedúci daného semináru vie generovať ospravedlnenky na školy
 - [x] Vedúci daného semináru vie generovať štítky
-- [x] Vedúci daného semináru vizuálne vidí stav opravovania úloh v sérií
+- [ ] Vedúci daného semináru vizuálne vidí stav opravovania úloh v sérií
 - [ ] Vedúci daného semináru vie uzavrieť poradie série
 - [x] Vedúci daného semináru vie nahrať časopis
 
@@ -155,8 +155,8 @@
 - [x] Vedúci (správca obsahu) vie pridať príspevok
 - [x] Vedúci (správca obsahu) vie upraviť príspevok
 - [ ] Vedúci (správca obsahu) je upozornený chybou ak chce pridať príliš dlhý short_text ... tento patrí do description
-- [x] Kadžý vie zobraziť príspevky chronologicky
-- [ ] K príspevku sa dajú pripojiť linky
+- [x] Každý vie zobraziť príspevky chronologicky
+- [x] K príspevku sa dajú pripojiť linky
 
 ### Verzia 3.x
 - [ ] Do banneru sa dá pridať upozornenie
@@ -167,7 +167,7 @@
 
 ## Statické stránky
 -  [ ] Vedúci (správca obsahu) vie pridať statickú stránku
--  [ ] Vedúci (správca obsahu) vie upraviť statickú stránku
+-  [x] Vedúci (správca obsahu) vie upraviť statickú stránku
 -  [x] Každý si vie pozrieť zverejnenú statickú stránku
 -  [ ] Vedúci si vedia pozrieť nezverejnenú statickú stránku
 
