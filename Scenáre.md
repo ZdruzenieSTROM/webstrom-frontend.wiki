@@ -86,7 +86,7 @@
 
 ## Opravovanie
 - [x] Vedúci daného semináru si vie stiahnuť riešenia v zipku. Riešenia po termíne sú odlíšené
-- [ ] Vedúci daného semináru vie nahrať opravené riešenia v zipku
+- [x] Vedúci daného semináru vie nahrať opravené riešenia v zipku
 - [x] Vedúci daného semináru vie zobraziť riešenie konkrétneho riešiteľa
 - [x] Vedúci daného semináru vie nahrať riešenie konkrétneho riešiteľa
 - [x] Vedúci daného semináru vie nahrať opravené riešenie konkrétneho riešiteľa
