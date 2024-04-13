@@ -96,7 +96,7 @@
 ### Verzia 3.x
 - [ ] Vedúci daného semináru vie označiť najkrajšie riešenia
 - [ ] Vedúci daného semináru vie priradiť opravovateľov
-- [ ] Vedúci daného semináru vie nahrať vzorák
+- [x] Vedúci daného semináru vie nahrať vzorák
 - [ ] Vedúci daného semináru vie nahrať komentár
 - [ ] Vedúci vie spravovať hlasy
 - [ ] Vedúci vie nahodiť upozornenie riešiteľa (opozdenia, opisovania, porušenia pravidiel) a vie si to zobraziť
