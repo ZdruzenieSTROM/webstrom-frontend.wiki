@@ -166,10 +166,10 @@
 - [ ] Vedúci (správca obsahu) vie upraviť a odstrániť položku v menu
 
 ## Statické stránky
--  [ ] Vedúci (správca obsahu) vie pridať statickú stránku
+-  [x] Vedúci (správca obsahu) vie pridať statickú stránku
 -  [x] Vedúci (správca obsahu) vie upraviť statickú stránku
 -  [x] Každý si vie pozrieť zverejnenú statickú stránku
--  [ ] Vedúci si vedia pozrieť nezverejnenú statickú stránku
+-  [x] Vedúci si vedia pozrieť nezverejnenú statickú stránku
 
 ## Obsah
 -  [ ] Existuje stránka o 2 percentách
