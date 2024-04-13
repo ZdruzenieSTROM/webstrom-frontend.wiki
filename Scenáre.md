@@ -6,7 +6,7 @@
 - [x] Ak vyplní používateľ správne dáta, príde mu overovací email a stránka mu oznámi, že mu prišiel
 - [x] Verifikačný email obsahuje link, ktorý po kliknutí aktivuje účet a presmeruje užívateľa na rozumnú stránku
 - [x] Ak nevyplnil povinné polia upozorníme ho
-- [ ] Ak zadal rôzne heslá upozorníme ho a heslá zmažeme
+- [x] Ak zadal rôzne heslá, upozorníme ho
 - [x] Ak zaškrtne, že nie je študentom školy, nemusí vyplniť školu a ročník
 - [x] Ak zaškrtne, že jeho škola nie je v zozname, bude môcť vyplniť údaje o škole a po registrácie príde vedúcim na mail notifikácia
 - [x] Ak je telefónne číslo v nesprávnom formáte upozorníme ho
@@ -16,7 +16,7 @@
 
 ### Verzia 1.x
 - [x] Užívateľ si vie zmeniť heslo
-- [ ] Užívateľ si vie zresetovať heslo
+- [x] Užívateľ si vie zresetovať heslo
 - [x] Užívateľ vie opraviť údaje
 - [x] Užívateľ si vie zmeniť školu na takú ktorá nie je v zozname, vyplniť poznámku a vedúci budú notifikaní, že majú školu pridať.
 - [x] Užívateľ si vie zmeniť v profile, že už nenavštevuje školu
