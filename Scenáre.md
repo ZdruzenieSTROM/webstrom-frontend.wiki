@@ -82,7 +82,7 @@
 - [ ] Vedúci, ktorý nevedúcuje daný seminár vidí komentáre rovnako ako účastník
 
 ### Verzia 3.x
-- [ ] Ak účastník dal komentár k úlohe, bude notifikovaný ak sa v diskusii stane nejaká akcia
+- [x] Ak účastník dal komentár k úlohe, bude notifikovaný ak sa v diskusii stane nejaká akcia
 
 ## Opravovanie
 - [x] Vedúci daného semináru si vie stiahnuť riešenia v zipku. Riešenia po termíne sú odlíšené
