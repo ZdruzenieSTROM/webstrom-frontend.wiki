@@ -27,13 +27,11 @@
 ## Správa profilov vedúcimi
 
 ### Verzia 2.x
-- [ ] Vedúci (správca obsahu) vie pridať školu 
-- [ ] Vedúci (správca obsahu) vie upraviť údaje školy
-- [ ] Vedúci (správca obsahu) vie zmeniť účastníkovi školu, a ročník
-- [ ] Vedúci vie zaregistrovať účastníka do semestra, ktorý vedúcuje
-
-### Verzia 3.x
-- [ ] Vedúci vie vytvoriť profil účastníkovi, ktorý poslal papierove riešenie
+- [x] Vedúci (správca obsahu) vie pridať školu 
+- [x] Vedúci (správca obsahu) vie upraviť údaje školy
+- [x] Vedúci (správca obsahu) vie zmeniť účastníkovi školu, a ročník
+- [x] Vedúci vie zaregistrovať účastníka do semestra, ktorý vedúcuje
+- [x] Vedúci vie vytvoriť profil účastníkovi, ktorý poslal papierove riešenie
 
 ### Verzia 4.x
 - [ ] Vedúci vie hromadne vytvoriť profily
@@ -41,7 +39,7 @@
 
 ## Login
 - [x] Užívateľ sa vie prihlásiť do svojho účtu
-- [ ] Pri prihlásení je možnosť prekliku na registráciu
+- [x] Pri prihlásení je možnosť prekliku na registráciu
 
 ### Verzia 3.x
 - [ ] Po prihlásení redirect na seminár, ktorý je vhodný pre vekovú kategóriu riešiteľa
@@ -63,9 +61,9 @@
 - [x] Účastník si vie pozrieť odovzdané riešenie
 - [x] Účastník nevie nahrať po termíne (ak uplynuli povolené omeškania)
 - [x] Účastník nevie znova odovzdať úlohu ak to v danom stave omeškania nie je povolené
-- [ ] Dá sa prekliknúť sa na pravidlá
-- [ ] Dá sa prekliknúť na tipy ako dobre riešiť (Možno nejaký handling obsahu)
-- [ ] Pri odovzdávaní zobrazíme nejaké usmernenie ako odovzať (iba pdf a nerozmazane odporučiť scan)
+- [x] Dá sa prekliknúť sa na pravidlá
+- [x] Dá sa prekliknúť na tipy ako dobre riešiť (Možno nejaký handling obsahu)
+- [x] Pri odovzdávaní zobrazíme nejaké usmernenie ako odovzať (iba pdf a nerozmazane odporučiť scan)
 
 ## Komentáre k úlohám
 
@@ -91,12 +89,12 @@
 - [x] Vedúci daného semináru vie nahrať riešenie konkrétneho riešiteľa
 - [x] Vedúci daného semináru vie nahrať opravené riešenie konkrétneho riešiteľa
 - [x] Vedúci daného semináru vie zapísať body konkrétneho riešiteľa
-- [ ] Vedúci daného semináru vie vytvoriť odovzdanie úlohy za daného riešiteľa
+- [x] Vedúci daného semináru vie vytvoriť odovzdanie úlohy za daného riešiteľa
+- [x] Vedúci daného semináru vie nahrať vzorák
 
 ### Verzia 3.x
 - [ ] Vedúci daného semináru vie označiť najkrajšie riešenia
 - [ ] Vedúci daného semináru vie priradiť opravovateľov
-- [x] Vedúci daného semináru vie nahrať vzorák
 - [ ] Vedúci daného semináru vie nahrať komentár
 - [ ] Vedúci vie spravovať hlasy
 - [ ] Vedúci vie nahodiť upozornenie riešiteľa (opozdenia, opisovania, porušenia pravidiel) a vie si to zobraziť
@@ -108,8 +106,8 @@
 - [ ] Vedúci daného semináru vie generovať pozvánky
 - [ ] Vedúci daného semináru vie generovať ospravedlnenky na školy
 - [x] Vedúci daného semináru vie generovať štítky
-- [ ] Vedúci daného semináru vizuálne vidí stav opravovania úloh v sérií
-- [ ] Vedúci daného semináru vie uzavrieť poradie série
+- [x] Vedúci daného semináru vizuálne vidí stav opravovania úloh v sérií
+- [x] Vedúci daného semináru vie uzavrieť poradie série
 - [x] Vedúci daného semináru vie nahrať časopis
 
 ### Verzia 3.x
@@ -120,16 +118,15 @@
 - [x] Užívateľ si vie pozrieť vzorové riešenie
 - [x] Užívateľ si vie zobraziť poradie
 - [x] Užívateľ si vie pozrieť časopis
-- [ ] Užívateľ vidí, či je séria uzavretá a poradie finálne
+- [x] Užívateľ vidí, či je séria uzavretá a poradie finálne
 - [x] Bonifikácia sa spočítala správne
 
 ### Verzia 3.x
-- [ ] Užívateľ vidí či dostal hlasy
 - [ ] Užívateľ vidí, či odovzdal po termíne
 
 ## Nahratie semestra
 - [ ] Vedúci daného semináru vie vytvoriť semester, ideálne nahratím zdrojáku k úlohám a následným doopravením.
-- [ ] Vedúci daného semináru vie upraviť súčtový vzorec, deadliny a povolené omeškania
+- [x] Vedúci daného semináru vie upraviť súčtový vzorec, deadliny a povolené omeškania
 
 # Jednodňové súťaže
 
@@ -142,9 +139,9 @@
 
 
 ## Administrácia jednodňoviek
--  [ ] Vedúci daného semináru vie vytvoriť nový ročník
--  [ ] Vedúci daného semináru vie nastaviť registráciu
--  [ ] Vedúci daného semináru vie pridať brožúrku, výsledkovku ...
+-  [x] Vedúci daného semináru vie vytvoriť nový ročník
+-  [x] Vedúci daného semináru vie nastaviť registráciu
+-  [x] Vedúci daného semináru vie pridať brožúrku, výsledkovku ...
 
 ### Verzia 3.x
 - [ ] Výsledky sú zobrazované ako poradie série
@@ -154,7 +151,7 @@
 ## Príspevky
 - [x] Vedúci (správca obsahu) vie pridať príspevok
 - [x] Vedúci (správca obsahu) vie upraviť príspevok
-- [ ] Vedúci (správca obsahu) je upozornený chybou ak chce pridať príliš dlhý short_text ... tento patrí do description
+- [x] Vedúci (správca obsahu) je upozornený chybou ak chce pridať príliš dlhý short_text ... tento patrí do description
 - [x] Každý vie zobraziť príspevky chronologicky
 - [x] K príspevku sa dajú pripojiť linky
 
@@ -176,11 +173,11 @@
 -  [ ] Existuje stránka s kontaktom
 -  [ ] Existuje stránka s informáciami o združení, stiahnutím stanov a prihláškou do združenia
 -  [x] Existuje stránka s ochranou osobných údajov  
--  [ ] Existuje rázcestníková stránka na naše aktivity
+-  [x] Existuje rázcestníková stránka na naše aktivity
 
 # Administrácia
-- [ ] Pri chybe príde upozornenie na email
+- [x] Pri chybe príde upozornenie na email
 
 # Vizuál
-- [ ] Stránku vieme zobraziť na mobile
+- [x] Stránku vieme zobraziť na mobile
 - [x] Stránka má favicon a vhodný názov v tabe
